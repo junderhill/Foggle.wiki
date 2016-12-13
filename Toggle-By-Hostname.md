@@ -18,4 +18,7 @@ Then within your configuration file for the project you can create an app settin
 You can now use wildcards (`*`) within the config list of host names. For example, you may have a cluster of test servers where the host name is similar to `COM-TESTWEB01`, `COM-TESTWEB02`, etc.. In this scenario your configuration file may look like this.
 
 ```
+<appSettings>
+    <add key="Foggle.NewFeature.Hostnames" value="COM-TESTWEB*" />
+</appSettings>
 ```
